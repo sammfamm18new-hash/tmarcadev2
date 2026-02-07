@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Total Math V2 | OvO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syncopate:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body data-page="play" data-game="ovo">
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+
+    <nav class="top-bar">
+      <div class="top-inner">
+        <div class="brand">Total Math V2</div>
+        <div class="top-links">
+          <a class="nav-link" href="../index.html">Home Screen</a>
+          <a class="nav-link" href="../games.html">All Games</a>
+          <a class="nav-link" href="../about.html">About</a>
+        </div>
+        <button class="pill emergency" id="emergency">Emergency</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-shell">
+        <div class="hero-label">Now Playing</div>
+        <h1 id="game-hero-title">OvO</h1>
+        <p>Play inside a dedicated window. Fullscreen is optional for best control.</p>
+        <div class="hero-actions">
+          <button class="pill" id="launch-random">Launch Random</button>
+          <a class="pill ghost link-pill" href="../games.html">All Games</a>
+          <a class="pill ghost link-pill" href="../index.html">Home Screen</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="stat-label">Current Node</span>
+            <span class="stat-value" id="current-node">ovo</span>
+          </div>
+          <div>
+            <span class="stat-label">Signal</span>
+            <span class="stat-value">Stable</span>
+          </div>
+          <div>
+            <span class="stat-label">Mode</span>
+            <span class="stat-value">Play</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-shell">
+      <section class="player">
+        <div class="player-header">
+          <div>
+            <h2 id="player-title">OvO</h2>
+            <p id="player-desc">Loading description...</p>
+          </div>
+          <div class="player-controls">
+            <button class="pill" id="fullscreen">Full Screen</button>
+            <button class="pill ghost hidden" id="exit-fullscreen">Back</button>
+            <button class="pill ghost" id="refresh">Reload</button>
+          </div>
+        </div>
+        <p class="player-note">Note: Some games work better in non‑fullscreen.</p>
+        <div class="player-frame-shell" id="player-shell">
+          <iframe
+            id="game-frame"
+            title="Game player"
+            allow="fullscreen; autoplay; clipboard-read; clipboard-write"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Total Math V2 by Ahmad Abu Sammour.</span>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>
